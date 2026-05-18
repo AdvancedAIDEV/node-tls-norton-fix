@@ -1,0 +1,23 @@
+{
+  "name": "advancedaidev-skills",
+  "owner": {
+    "name": "AdvancedAIDEV",
+    "url": "https://github.com/AdvancedAIDEV"
+  },
+  "metadata": {
+    "description": "Claude Code skills published by AdvancedAIDEV.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "node-tls-norton-fix",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AdvancedAIDEV/node-tls-norton-fix.git"
+      },
+      "description": "Diagnoses and applies the NODE_OPTIONS=--use-system-ca workaround when Norton AntiVirus's HTTPS interception breaks Node.js TLS on Windows.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}

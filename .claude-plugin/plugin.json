@@ -1,0 +1,25 @@
+{
+  "name": "node-tls-norton-fix",
+  "description": "Claude Code skill that diagnoses and applies the NODE_OPTIONS=--use-system-ca workaround when Norton AntiVirus's HTTPS interception breaks Node.js TLS on Windows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AdvancedAIDEV",
+    "url": "https://github.com/AdvancedAIDEV"
+  },
+  "homepage": "https://github.com/AdvancedAIDEV/node-tls-norton-fix",
+  "repository": "https://github.com/AdvancedAIDEV/node-tls-norton-fix",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "node",
+    "nodejs",
+    "tls",
+    "ssl",
+    "norton",
+    "antivirus",
+    "windows",
+    "npm",
+    "use-system-ca"
+  ]
+}
